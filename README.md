@@ -1,4 +1,4 @@
-# Minimalist Coffee With Milk ☕
+# Minimalist Coffee With Milk
 
 A minimal Chrome theme in a warm, latte palette, by Miguel Euraque.
 
