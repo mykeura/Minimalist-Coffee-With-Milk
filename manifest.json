@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "version": "2.6.1",
+  "version": "2.6.2",
   "name": "Minimalist Coffee With Milk",
-  "description": "Minimalist Coffee With Milk by mykeura",
+  "description": "A minimal Chrome theme: warm latte frame, creamy surfaces, soft warm-gray text.",
   "author": "Miguel Euraque",
   "theme": {
     "colors": {
