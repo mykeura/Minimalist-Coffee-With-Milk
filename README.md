@@ -4,7 +4,7 @@ A minimal Chrome theme in a warm, latte palette, by Miguel Euraque.
 
 A warm latte frame, a creamier toolbar and new tab page, and a soft warm gray for the text. The whole theme sits in the milky brown of coffee cut with milk, cozy without feeling heavy.
 
-![Minimalist Coffee With Milk Theme Preview](images/preview.png)
+![Minimalist Coffee With Milk Theme Preview](images/preview.jpg)
 
 ![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg?style=flat-square)
 
